@@ -1,0 +1,121 @@
+{
+  "elegant": {
+    "name": "Elegant",
+    "description": "Monochromatic slate/gray - Professional, minimalist, timeless",
+    "fontFamily": "system-ui, -apple-system, sans-serif",
+    "colors": {
+      "light": {
+        "background": "255 255 255",
+        "foreground": "10 10 10",
+        "accent": "71 85 105",
+        "accentHover": "51 65 85",
+        "muted": "243 244 246",
+        "border": "229 231 235"
+      },
+      "dark": {
+        "background": "10 10 10",
+        "foreground": "250 250 250",
+        "accent": "148 163 184",
+        "accentHover": "203 213 225",
+        "muted": "31 41 55",
+        "border": "55 65 81"
+      }
+    }
+  },
+  "creative": {
+    "name": "Creative",
+    "description": "Vibrant purple/pink gradient - Artistic, energetic, bold",
+    "fontFamily": "'Nunito', 'Quicksand', system-ui, sans-serif",
+    "fontImport": "https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Quicksand:wght@600;700&display=swap",
+    "colors": {
+      "light": {
+        "background": "255 250 255",
+        "foreground": "31 12 48",
+        "accent": "147 51 234",
+        "accentHover": "126 34 206",
+        "muted": "250 245 255",
+        "border": "233 213 255"
+      },
+      "dark": {
+        "background": "15 5 25",
+        "foreground": "250 245 255",
+        "accent": "192 132 252",
+        "accentHover": "216 180 254",
+        "muted": "35 15 55",
+        "border": "88 28 135"
+      }
+    }
+  },
+  "tech": {
+    "name": "Tech",
+    "description": "Cyan/blue tech palette - Futuristic, technical, modern",
+    "fontFamily": "'JetBrains Mono', 'Rajdhani', monospace, sans-serif",
+    "fontImport": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Rajdhani:wght@600;700&display=swap",
+    "colors": {
+      "light": {
+        "background": "248 250 252",
+        "foreground": "15 23 42",
+        "accent": "6 182 212",
+        "accentHover": "8 145 178",
+        "muted": "241 245 249",
+        "border": "203 213 225"
+      },
+      "dark": {
+        "background": "3 7 18",
+        "foreground": "241 245 249",
+        "accent": "34 211 238",
+        "accentHover": "103 232 249",
+        "muted": "15 23 42",
+        "border": "30 58 138"
+      }
+    }
+  },
+  "warm": {
+    "name": "Warm",
+    "description": "Warm orange/amber with earth tones - Welcoming, accessible, human-centered",
+    "fontFamily": "'Inter', 'Poppins', system-ui, sans-serif",
+    "fontImport": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@600;700&display=swap",
+    "colors": {
+      "light": {
+        "background": "255 251 235",
+        "foreground": "69 26 3",
+        "accent": "234 88 12",
+        "accentHover": "194 65 12",
+        "muted": "254 243 199",
+        "border": "253 224 71"
+      },
+      "dark": {
+        "background": "23 15 5",
+        "foreground": "254 243 199",
+        "accent": "251 146 60",
+        "accentHover": "253 186 116",
+        "muted": "41 28 9",
+        "border": "120 53 15"
+      }
+    }
+  },
+  "ocean": {
+    "name": "Ocean",
+    "description": "Deep teal/turquoise - Calm, professional, trustworthy",
+    "fontFamily": "'Merriweather', 'Lato', serif, sans-serif",
+    "fontImport": "https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Lato:wght@400;700&display=swap",
+    "colors": {
+      "light": {
+        "background": "240 253 250",
+        "foreground": "19 78 74",
+        "accent": "20 184 166",
+        "accentHover": "13 148 136",
+        "muted": "204 251 241",
+        "border": "153 246 228"
+      },
+      "dark": {
+        "background": "4 20 25",
+        "foreground": "204 251 241",
+        "accent": "45 212 191",
+        "accentHover": "94 234 212",
+        "muted": "19 78 74",
+        "border": "15 118 110"
+      }
+    }
+  }
+}

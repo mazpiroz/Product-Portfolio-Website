@@ -1,0 +1,271 @@
+@import "tailwindcss";
+
+/* Theme: Elegant (Default) */
+html.theme-elegant {
+  --font-family: system-ui, -apple-system, sans-serif;
+  --bg: rgb(255, 255, 255);
+  --fg: rgb(10, 10, 10);
+  --accent: rgb(71, 85, 105);
+  --muted: rgb(243, 244, 246);
+  --border: rgb(229, 231, 235);
+}
+
+html.theme-elegant.dark {
+  --bg: rgb(10, 10, 10);
+  --fg: rgb(250, 250, 250);
+  --accent: rgb(148, 163, 184);
+  --muted: rgb(31, 41, 55);
+  --border: rgb(55, 65, 81);
+}
+
+/* Theme: Creative */
+html.theme-creative {
+  --font-family: 'Nunito', 'Quicksand', system-ui, sans-serif;
+  --bg: rgb(252, 231, 255);  /* vibrant light purple background */
+  --fg: rgb(88, 28, 135);     /* deep purple text */
+  --accent: rgb(147, 51, 234); /* bright purple accent */
+  --muted: rgb(233, 213, 255); /* vibrant light purple for sections */
+  --border: rgb(192, 132, 252); /* purple border */
+}
+
+html.theme-creative.dark {
+  --bg: rgb(15, 5, 25);
+  --fg: rgb(250, 245, 255);
+  --accent: rgb(192, 132, 252);
+  --muted: rgb(35, 15, 55);
+  --border: rgb(88, 28, 135);
+}
+
+/* Theme: Tech */
+html.theme-tech {
+  --font-family: 'JetBrains Mono', 'Rajdhani', monospace, sans-serif;
+  --bg: rgb(248, 250, 252);
+  --fg: rgb(15, 23, 42);
+  --accent: rgb(6, 182, 212);
+  --muted: rgb(241, 245, 249);
+  --border: rgb(203, 213, 225);
+}
+
+html.theme-tech.dark {
+  --bg: rgb(3, 7, 18);
+  --fg: rgb(241, 245, 249);
+  --accent: rgb(34, 211, 238);
+  --muted: rgb(15, 23, 42);
+  --border: rgb(30, 58, 138);
+}
+
+/* Theme: Ocean */
+html.theme-ocean {
+  --font-family: 'Merriweather', 'Lato', serif, sans-serif;
+  --bg: rgb(240, 253, 250);
+  --fg: rgb(19, 78, 74);
+  --accent: rgb(20, 184, 166);
+  --muted: rgb(204, 251, 241);
+  --border: rgb(153, 246, 228);
+}
+
+html.theme-ocean.dark {
+  --bg: rgb(4, 20, 25);
+  --fg: rgb(204, 251, 241);
+  --accent: rgb(45, 212, 191);
+  --muted: rgb(19, 78, 74);
+  --border: rgb(15, 118, 110);
+}
+
+/* Theme: Dark */
+html.theme-dark {
+  --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', system-ui, sans-serif;
+  --bg: rgb(10, 10, 10);
+  --fg: rgb(229, 229, 229);
+  --accent: rgb(96, 165, 250);
+  --muted: rgb(23, 23, 23);
+  --border: rgb(38, 38, 38);
+}
+
+html.theme-dark.dark {
+  --bg: rgb(0, 0, 0);
+  --fg: rgb(245, 245, 245);
+  --accent: rgb(147, 197, 253);
+  --muted: rgb(15, 15, 15);
+  --border: rgb(30, 30, 30);
+}
+
+/* Base Styles */
+html {
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--bg) !important;
+  color: var(--fg) !important;
+  font-family: var(--font-family) !important;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Force theme colors on all elements */
+* {
+  border-color: var(--border) !important;
+}
+
+section {
+  background-color: var(--muted) !important;
+}
+
+section#about {
+  background-color: var(--muted) !important;
+}
+
+a:hover {
+  color: var(--accent) !important;
+}
+
+/* All buttons and links styled as buttons */
+a[class*="bg-"], button {
+  background-color: white !important;
+  color: var(--fg) !important;
+}
+
+a[class*="bg-"]:hover, button:hover {
+  background-color: var(--accent) !important;
+  color: white !important;
+}
+
+/* Force all text elements to use theme foreground color */
+h1, h2, h3, h4, h5, h6, p, span, div, a, li {
+  color: var(--fg) !important;
+}
+
+/* Links get accent on hover */
+a:hover {
+  color: var(--accent) !important;
+}
+
+/* Fix tag/badge contrast - light background with dark text */
+span {
+  background-color: var(--bg) !important;
+  color: var(--fg) !important;
+}
+
+/* Keep buttons with accent color */
+button span, a span {
+  background-color: transparent !important;
+}
+
+/* Elegant theme specific enhancements */
+html.theme-elegant section#about {
+  background-color: var(--accent) !important;
+  color: white !important;
+}
+
+html.theme-elegant section#about h2,
+html.theme-elegant section#about p,
+html.theme-elegant section#about span,
+html.theme-elegant section#about div {
+  color: white !important;
+  background-color: transparent !important;
+}
+
+/* Tech theme specific enhancements */
+html.theme-tech section#about {
+  background-color: var(--accent) !important;
+  color: white !important;
+}
+
+html.theme-tech section#about h2,
+html.theme-tech section#about p,
+html.theme-tech section#about span,
+html.theme-tech section#about div {
+  color: white !important;
+  background-color: transparent !important;
+}
+
+html.theme-tech a[class*="block"] {
+  border: 2px solid var(--accent) !important;
+}
+
+html.theme-tech a[class*="block"]:hover {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 20px rgba(6, 182, 212, 0.3) !important;
+}
+
+/* Tech theme: cyan buttons on project detail pages */
+html.theme-tech a[class*="bg-"],
+html.theme-tech button {
+  background-color: var(--accent) !important;
+  color: white !important;
+}
+
+html.theme-tech a[class*="bg-"]:hover,
+html.theme-tech button:hover {
+  background-color: white !important;
+  color: var(--accent) !important;
+}
+
+/* Ocean theme specific enhancements */
+html.theme-ocean section#about {
+  background-color: var(--accent) !important;
+  color: white !important;
+}
+
+html.theme-ocean section#about h2,
+html.theme-ocean section#about p,
+html.theme-ocean section#about span,
+html.theme-ocean section#about div {
+  color: white !important;
+  background-color: transparent !important;
+}
+
+/* Creative theme specific enhancements */
+html.theme-creative section#about {
+  background-color: var(--accent) !important;
+  color: white !important;
+}
+
+html.theme-creative section#about h2,
+html.theme-creative section#about p,
+html.theme-creative section#about span,
+html.theme-creative section#about div {
+  color: white !important;
+  background-color: transparent !important;
+}
+
+/* Dark theme specific enhancements */
+html.theme-dark section#about {
+  background-color: var(--accent) !important;
+  color: white !important;
+}
+
+html.theme-dark section#about h2,
+html.theme-dark section#about p,
+html.theme-dark section#about span,
+html.theme-dark section#about div {
+  color: white !important;
+  background-color: transparent !important;
+}
+
+/* Dark theme: Fix button contrast on detail pages */
+html.theme-dark a[class*="bg-"],
+html.theme-dark button {
+  background-color: var(--accent) !important;
+  color: white !important;
+  border: 2px solid var(--accent) !important;
+}
+
+html.theme-dark a[class*="bg-"]:hover,
+html.theme-dark button:hover {
+  background-color: transparent !important;
+  color: var(--accent) !important;
+  border: 2px solid var(--accent) !important;
+}
+
+/* Dark theme: Social icons - lighter background for better contrast */
+html.theme-dark a[class*="block"] {
+  background-color: rgb(30, 30, 30) !important;
+  border: 1px solid rgb(60, 60, 60) !important;
+}
+
+html.theme-dark a[class*="block"]:hover {
+  background-color: var(--accent) !important;
+  border-color: var(--accent) !important;
+}

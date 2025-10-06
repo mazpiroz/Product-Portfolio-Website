@@ -1,0 +1,54 @@
+{
+  "name": "Your Name",
+  "tagline": "Product Manager & Technical Leader",
+  "bio": "I'm a product manager who bridges the gap between technology and user needs. With a background in software development and a passion for solving real problems, I build products that users love and businesses value.",
+  "email": "hello@example.com",
+  "location": "San Francisco, CA",
+  "_logoComment": "Logo display configuration. Choose what to display and in what order.",
+  "_logoOptions": {
+    "showImage": "Set to true to display logo image, false to hide it",
+    "showText": "Set to true to display text (uses 'name' field), false to hide it",
+    "order": "Choose 'image-first' to show image before text, or 'text-first' to show text before image. Only relevant when both showImage and showText are true",
+    "logoUrl": "URL to your logo image. Can be absolute (https://...) or relative (/images/logo.png). Required when showImage is true",
+    "logoAlt": "Alt text for accessibility. Defaults to 'name' field if not provided",
+    "imageRequirements": {
+      "height": "Image will render at 32px height (h-8), width scales automatically to maintain aspect ratio",
+      "recommendedSize": "For best results, use images that are 32-64px tall. Wider logos (up to 200px) work well for horizontal layouts",
+      "formats": "Use PNG with transparency for best results across all themes. SVG, JPG, and WebP also supported",
+      "optimization": "Optimize images for web to reduce load time. Keep file size under 50KB"
+    }
+  },
+  "_logoExamples": {
+    "textOnly": "showImage: false, showText: true",
+    "imageOnly": "showImage: true, showText: false, logoUrl: 'https://example.com/logo.png'",
+    "imageAndText": "showImage: true, showText: true, order: 'image-first', logoUrl: 'https://example.com/logo.png'",
+    "textAndImage": "showImage: true, showText: true, order: 'text-first', logoUrl: 'https://example.com/logo.png'"
+  },
+  "logo": {
+    "showImage": false,
+    "showText": true,
+    "order": "image-first",
+    "logoUrl": "",
+    "logoAlt": "Your Name"
+  },
+  "_socialComment": "Available platforms (16 total): github, linkedin, twitter, x, facebook, instagram, youtube, bluesky, mastodon, discord, twitch, tiktok, medium, dev, dribbble, behance",
+  "social": {
+    "github": "https://github.com/yourusername",
+    "linkedin": "https://linkedin.com/in/yourusername",
+    "x": "https://x.com/yourusername",
+    "youtube": "https://youtube.com/@yourusername",
+    "bluesky": "https://bsky.app/profile/yourusername.bsky.social"
+  },
+  "meta": {
+    "title": "Your Name - Portfolio",
+    "description": "Portfolio website showcasing my work as a Product Manager and Technical Leader",
+    "keywords": ["product manager", "portfolio", "product development", "technical leadership", "strategy", "user experience"]
+  },
+  "features": {
+    "darkMode": false,
+    "projectsPasswordProtected": true,
+    "projectsPassword": "demo123"
+  },
+  "_themeComment": "Available themes: elegant (Monochromatic slate/gray - Professional, minimalist, timeless), creative (Vibrant purple/pink - Artistic, energetic, bold), tech (Cyan/blue tech palette - Futuristic, technical, modern), ocean (Deep teal/turquoise - Calm, professional, trustworthy), dark (Black background with light accents - Modern, sleek, high contrast)",
+  "theme": "dark"
+}

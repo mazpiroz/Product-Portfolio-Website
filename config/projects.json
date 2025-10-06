@@ -1,0 +1,54 @@
+[
+  {
+    "slug": "product-launch-platform",
+    "title": "SaaS Product Launch Platform",
+    "description": "Led the development of a comprehensive platform that reduced time-to-market by 40%",
+    "thumbnail": "/logo.svg",
+    "tags": ["Product Strategy", "Agile", "User Research", "Analytics"],
+    "featured": true,
+    "year": "2024",
+    "links": {
+      "live": "https://example.com"
+    },
+    "content": {
+      "overview": "Spearheaded the creation of an internal product launch platform that streamlined our go-to-market process. By collaborating with engineering, design, and marketing teams, we built a solution that improved launch velocity and reduced coordination overhead by 60%.",
+      "challenges": [
+        "Coordinating across 5+ teams with conflicting priorities and timelines",
+        "Balancing feature complexity with time-to-market constraints",
+        "Defining success metrics that aligned with business objectives"
+      ],
+      "solutions": [
+        "Implemented weekly cross-functional syncs and created a shared roadmap visible to all stakeholders",
+        "Used prioritization frameworks (RICE) to make data-driven decisions on MVP scope",
+        "Established KPIs tied to customer adoption, retention, and revenue impact"
+      ],
+      "images": [
+        "/logo.svg"
+      ]
+    }
+  },
+  {
+    "slug": "mobile-app-redesign",
+    "title": "Mobile App Redesign Initiative",
+    "description": "Drove a complete UX overhaul that increased user engagement by 35%",
+    "thumbnail": "/logo.svg",
+    "tags": ["UX Design", "A/B Testing", "Customer Development", "Mobile"],
+    "featured": true,
+    "year": "2023",
+    "links": {},
+    "content": {
+      "overview": "Led the end-to-end redesign of our flagship mobile application based on extensive user research and competitive analysis. The project resulted in a 35% increase in daily active users and a 25% improvement in user satisfaction scores.",
+      "challenges": [
+        "Understanding root causes of poor user retention (68% churn in first week)",
+        "Balancing stakeholder requests with actual user needs",
+        "Managing scope creep while maintaining aggressive timeline"
+      ],
+      "solutions": [
+        "Conducted 50+ user interviews and analyzed behavioral data to identify friction points",
+        "Created an evidence-based prioritization framework using user impact vs. effort matrices",
+        "Implemented phased rollout with A/B testing to validate changes before full deployment"
+      ],
+      "images": []
+    }
+  }
+]
