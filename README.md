@@ -1,6 +1,6 @@
 # Fresh Portfolio Template
 
-A modern, fully customizable portfolio website built with [Fresh 2.1](https://fresh.deno.dev/) and [Deno](https://deno.com/). Perfect for product managers, developers, designers, and creative professionals who want a beautiful portfolio without touching code.
+A modern, fully customizable portfolio website built with [Fresh 2.1](https://fresh.deno.dev/) and [Deno](https://deno.com/). Built for product managers, engineers, and other creative professionals who want a professional looking portfolio with simple configuration options -or- ability to clone and code. 
 
 ## ✨ Features
 
@@ -171,7 +171,6 @@ This is a standard Fresh app and can be deployed to:
 
 - **Product Managers** - Showcase product launches and impact
 - **Developers** - Highlight your technical projects
-- **Designers** - Display your creative work
 - **Consultants** - Present case studies and results
 - **Anyone** - Build a professional online presence
 
